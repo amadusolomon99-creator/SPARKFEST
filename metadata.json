@@ -1,0 +1,6 @@
+{
+  "name": "Jubilee House",
+  "description": "Complete event catering, small chops, custom cakes, decorated desserts, venue decoration, and live entertainment for unforgettable weddings, birthdays, corporate events, and private celebrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

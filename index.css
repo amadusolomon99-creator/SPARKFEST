@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-porcelain: #FAF9F7;
+  --color-linen: #F2EFEA;
+  --color-hairline: #E4DDD6;
+  --color-espresso: #231F20;
+  --color-slate-warm: #5C5458;
+  --color-plum-deep: #1C151D;
+  --color-plum-card: #271E28;
+  --color-plum-line: #3C2F3E;
+  --color-berry: #8B1E3F;
+  --color-berry-dark: #6E1631;
+  --color-berry-soft: #F6EBEF;
+  --color-gold: #B8862D;
+  --color-gold-soft: #F5EBD6;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 84px;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a {
+    cursor: pointer;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
